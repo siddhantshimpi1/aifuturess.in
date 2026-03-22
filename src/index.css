@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Safran Group Inspired Palette */
+  --primary-blue: #0055A4;
+  --secondary-blue: #4097CF;
+  --accent-cyan: #84CFEB;
+  --accent-red: #BD2426;
+  --dark-grey: #4F5468;
+  --black: #000000;
+  --white: #FFFFFF;
+  --light-gray: #F5F7FA;
+  --dark-blue: #002244;
+
+  --font-main: 'Inter', system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-main);
+  background-color: var(--light-gray);
+  color: var(--black);
+  overflow-x: hidden;
+}
+
+.btn {
+  @apply inline-block px-6 py-3 rounded-full font-semibold cursor-pointer transition-all duration-300 border-none;
+}
+
+@layer utilities {
+  .animate-gradient-x {
+    background-size: 200% 200%;
+    animation: gradient-x 5s ease infinite;
+  }
+}
+
+@keyframes gradient-x {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
