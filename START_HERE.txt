@@ -1,0 +1,30 @@
+AI FUTURESS — ai-internship-platform
+====================================
+
+1) Open a terminal in this folder and run:
+   npm install
+
+2) Local development (frontend + API together):
+   npm run dev
+   Then open the Local URL Vite prints (often http://localhost:5173).
+   API runs on port 3001; forms call /api via the dev proxy.
+
+3) Self-test the API (no manual steps):
+   npm run verify
+   Should print: [verify] OK
+
+4) Production build:
+   npm run build
+   Output: dist/
+
+5) Production run (you need Node on the server):
+   - Set ADMIN_SECRET in a .env file (copy from .env.example).
+   - Serve dist/ as static files (e.g. nginx).
+   - Run: npm start  (starts only the API; configure reverse proxy /api -> :3001)
+   OR set VITE_API_URL to your public API URL before npm run build if API is on another host.
+
+6) Private admin (your submissions):
+   https://your-site/admin
+   Use the same ADMIN_SECRET as in .env.
+
+Data file: data/aifuturess.sqlite — back it up.

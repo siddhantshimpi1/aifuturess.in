@@ -5,18 +5,15 @@ import Home from './pages/Home';
 import Services from './pages/Services';
 import Internship from './pages/Internship';
 import Register from './pages/Register';
-
 import About from './pages/About';
 import SuccessStories from './pages/SuccessStories';
 import PartnersClients from './pages/PartnersClients';
-
-// Placeholder components for routes we haven't built yet
-const PlaceholderPage = ({ title }) => (
-  <div className="min-h-[60vh] flex flex-col items-center justify-center text-center p-6">
-    <h1 className="text-4xl font-bold text-[#002244] mb-4">{title}</h1>
-    <p className="text-[#4F5468] text-xl">Coming Soon</p>
-  </div>
-);
+import Contact from './pages/Contact';
+import Payment from './pages/Payment';
+import Admin from './pages/Admin';
+import Privacy from './pages/Privacy';
+import Terms from './pages/Terms';
+import Careers from './pages/Careers';
 
 function App() {
   return (
@@ -30,6 +27,12 @@ function App() {
           <Route path="/success-stories" element={<SuccessStories />} />
           <Route path="/partners" element={<PartnersClients />} />
           <Route path="/register" element={<Register />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/payment" element={<Payment />} />
+          <Route path="/admin" element={<Admin />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/terms" element={<Terms />} />
+          <Route path="/careers" element={<Careers />} />
         </Routes>
       </Layout>
     </Router>

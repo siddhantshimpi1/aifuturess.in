@@ -77,7 +77,7 @@ const Services = () => {
                 {service.desc}
               </p>
               <Link to="/contact" className="text-[#0055A4] font-bold hover:underline">
-                Learn more &rarr;
+                Get in touch →
               </Link>
             </motion.div>
           ))}
